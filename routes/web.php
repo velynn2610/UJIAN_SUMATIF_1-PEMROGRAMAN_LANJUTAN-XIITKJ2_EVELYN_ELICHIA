@@ -1,7 +1,7 @@
 <?php
 
 use Illuminate\Support\Facades\Route;
-
+use App\Http\Controllers\UserController;
 /*
 |--------------------------------------------------------------------------
 | Web Routes
@@ -13,6 +13,16 @@ use Illuminate\Support\Facades\Route;
 |
 */
 
-Route::get('/', function () {
-    return view('welcome');
+// Route::get('/students', [UserController::class, 'index'])
+//     ->name('students.index');
+
+// Route::get('/students/{id}', [StudentsController::class, 'show'])->name('students.show');
+
+Route::name('students.')->prefix('students')->group(function(){
+
+    Route::get('/', [UserController::class, 'index'])->name('index');
+
+    Route::get('/{studentsId}', [UserController::class, 'show'])->name('students.show');
+
 });
+

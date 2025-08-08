@@ -1,0 +1,16 @@
+body {
+    background-color: #0000;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.5;
+}
+h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #662a3e;
+}
+.custom-card {
+    background: #fff2f4;
+}
+p{
+    color:  #b33d65;
+}
